@@ -9,6 +9,18 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-04
+
+### Changed
+
+- Raised the MSRV to Rust 1.100 (`rust-version = "1.100"`); the CI MSRV job now checks on 1.100.0.
+
+### Removed
+
+- Dropped unused dependencies: `armature-core`, `armature-log`, `fluent`, `icu_calendar`, `icu_datetime`, `icu_decimal`, `icu_locale_core`, `icu_plurals`, `once_cell`.
+- **Breaking:** removed the `icu` feature (also dropped from `full`). No code was gated on it; it only compiled the ICU crates.
+- **Breaking:** removed the implicit `armature-core` feature (it enabled nothing).
+
 ## [0.8.0] - 2026-10-29
 
 ### Changed
